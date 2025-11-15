@@ -1,0 +1,25 @@
+{
+  "name": "@thilina98/subscription-tracker-types",
+  "version": "1.0.0",
+  "description": "Shared types for subscription-tracker",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "private": true,
+  "scripts": {
+    "build": "tsc"
+  },
+  "author": "thilina-ilesinghe",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thilina98/subscription-tracker-types.git"
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com/"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
